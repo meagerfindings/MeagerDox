@@ -1,0 +1,395 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="760" viewBox="0 0 1560 760" role="img" aria-labelledby="title description">
+<title id="title">MeagerDox · Mouse &amp; media</title>
+<desc id="description">Hold J or left Ctrl on BASE · or toggle with either MEDIA key. 76 keys from keymap.c. Muted keys are transparent; dark keys are disabled.</desc>
+<rect width="1560" height="760" fill="#f3f6fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142a40">
+<text x="28" y="36" font-size="25" font-weight="bold">MeagerDox / Mouse &amp; media</text>
+<text x="28" y="62" font-size="15">Hold J or left Ctrl on BASE · or toggle with either MEDIA key</text>
+<g transform="translate(28 85) scale(76)">
+<g data-keycode="_______" transform="rotate(0 0 0) translate(0 0.375)"><title>_______</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(1.5 0.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(2.5 0.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="LGUI(KC_RIGHT)" transform="rotate(0 0 0) translate(3.5 0)"><title>LGUI(KC_RIGHT)</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.17525773195876287" fill="#102e48">Cmd+→</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(4.5 0.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(5.5 0.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(6.5 0.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(0 1.375)"><title>_______</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(1.5 1.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_MS_WH_UP" transform="rotate(0 0 0) translate(2.5 1.125)"><title>KC_MS_WH_UP</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16707616707616704" fill="#102e48">Wheel ↑</text>
+</g>
+<g data-keycode="KC_MS_UP" transform="rotate(0 0 0) translate(3.5 1)"><title>KC_MS_UP</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16545012165450118" fill="#102e48">Mouse ↑</text>
+</g>
+<g data-keycode="KC_MS_WH_DOWN" transform="rotate(0 0 0) translate(4.5 1.125)"><title>KC_MS_WH_DOWN</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16707616707616704" fill="#102e48">Wheel ↓</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(5.5 1.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(6.5 1.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="1.45" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.24" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.795" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(0 2.375)"><title>_______</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="LCTL(KC_LEFT)" transform="rotate(0 0 0) translate(1.5 2.375)"><title>LCTL(KC_LEFT)</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Ctrl+←</text>
+</g>
+<g data-keycode="KC_MS_LEFT" transform="rotate(0 0 0) translate(2.5 2.125)"><title>KC_MS_LEFT</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.1596244131455399" fill="#102e48">Mouse ←</text>
+</g>
+<g data-keycode="KC_MS_DOWN" transform="rotate(0 0 0) translate(3.5 2)"><title>KC_MS_DOWN</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16545012165450118" fill="#102e48">Mouse ↓</text>
+</g>
+<g data-keycode="KC_MS_RIGHT" transform="rotate(0 0 0) translate(4.5 2.125)"><title>KC_MS_RIGHT</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.1596244131455399" fill="#102e48">Mouse →</text>
+</g>
+<g data-keycode="RCTL(KC_RIGHT)" transform="rotate(0 0 0) translate(5.5 2.25)"><title>RCTL(KC_RIGHT)</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16957605985037405" fill="#102e48">RCtrl+→</text>
+</g>
+<g data-keycode="XXXXXXX" transform="rotate(0 0 0) translate(0 3.375)"><title>XXXXXXX</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#384b5c" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#536879"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#ffffff">Disabled</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(1.5 3.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_MS_WH_LEFT" transform="rotate(0 0 0) translate(2.5 3.125)"><title>KC_MS_WH_LEFT</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16113744075829384" fill="#102e48">Wheel ←</text>
+</g>
+<g data-keycode="LGUI(KC_LEFT)" transform="rotate(0 0 0) translate(3.5 3)"><title>LGUI(KC_LEFT)</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.17525773195876287" fill="#102e48">Cmd+←</text>
+</g>
+<g data-keycode="KC_MS_WH_RIGHT" transform="rotate(0 0 0) translate(4.5 3.125)"><title>KC_MS_WH_RIGHT</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16113744075829384" fill="#102e48">Wheel →</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(5.5 3.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(6.5 2.75)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="1.45" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.24" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.795" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(0.5 4.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(1.5 4.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(2.5 4.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(3.5 4)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(4.5 4.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(30 6.5 4.25) translate(7.5 3.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(30 6.5 4.25) translate(8.5 3.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(30 6.5 4.25) translate(8.5 4.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_MS_BTN1" transform="rotate(30 6.5 4.25) translate(6.5 4.25)"><title>KC_MS_BTN1</title>
+<rect x=".025" y=".025" width="0.95" height="1.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="1.045" text-anchor="middle" font-size="0.15489749430523916" fill="#102e48">Left click</text>
+</g>
+<g data-keycode="KC_MS_BTN2" transform="rotate(30 6.5 4.25) translate(7.5 4.25)"><title>KC_MS_BTN2</title>
+<rect x=".025" y=".025" width="0.95" height="1.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="1.045" text-anchor="middle" font-size="0.1335952848722986" fill="#102e48">Right click</text>
+</g>
+<g data-keycode="_______" transform="rotate(30 6.5 4.25) translate(8.5 5.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="XKCD" transform="rotate(0 0 0) translate(12 0.25)"><title>XKCD</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.40499999999999997" text-anchor="middle" font-size="0.2" fill="#102e48">XKCD</text>
+<text x="0.5" y="0.685" text-anchor="middle" font-size="0.135" fill="#102e48">1319 URL</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(13 0.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(14 0.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(15 0)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(16 0.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(17 0.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_F15" transform="rotate(0 0 0) translate(18 0.375)"><title>KC_F15</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">F15</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(12 1.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="1.45" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.24" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.795" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(13 1.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(14 1.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(15 1)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(16 1.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(17 1.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_F14" transform="rotate(0 0 0) translate(18 1.375)"><title>KC_F14</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">F14</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(13 2.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(14 2.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_AUDIO_VOL_DOWN" transform="rotate(0 0 0) translate(15 2)"><title>KC_AUDIO_VOL_DOWN</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Vol -</text>
+</g>
+<g data-keycode="KC_AUDIO_VOL_UP" transform="rotate(0 0 0) translate(16 2.125)"><title>KC_AUDIO_VOL_UP</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Vol +</text>
+</g>
+<g data-keycode="KC_AUDIO_MUTE" transform="rotate(0 0 0) translate(17 2.375)"><title>KC_AUDIO_MUTE</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Mute</text>
+</g>
+<g data-keycode="KC_MEDIA_PLAY_PAUSE" transform="rotate(0 0 0) translate(18 2.375)"><title>KC_MEDIA_PLAY_PAUSE</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Play/pause</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(12 2.75)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="1.45" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.24" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.795" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(13 3.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(14 3.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="KC_MEDIA_PREV_TRACK" transform="rotate(0 0 0) translate(15 3)"><title>KC_MEDIA_PREV_TRACK</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.16464891041162227" fill="#102e48">Previous</text>
+</g>
+<g data-keycode="KC_MEDIA_NEXT_TRACK" transform="rotate(0 0 0) translate(16 3.125)"><title>KC_MEDIA_NEXT_TRACK</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#102e48">Next</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(17 3.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="XXXXXXX" transform="rotate(0 0 0) translate(18 3.375)"><title>XXXXXXX</title>
+<rect x=".025" y=".025" width="1.45" height="0.95" rx=".10" fill="#384b5c" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="1.28" height="0.74" rx=".09" fill="#536879"/>
+<text x="0.75" y="0.545" text-anchor="middle" font-size="0.2" fill="#ffffff">Disabled</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(14 4.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(15 4)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(16 4.125)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(17 4.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(0 0 0) translate(18 4.375)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="L_ID_2" transform="rotate(-30 13 4.25) translate(10 3.25)"><title>L_ID_2</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.13737373737373734" fill="#102e48">Layer ID 2</text>
+</g>
+<g data-keycode="_______" transform="rotate(-30 13 4.25) translate(11 3.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(-30 13 4.25) translate(10 4.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="_______" transform="rotate(-30 13 4.25) translate(10 5.25)"><title>_______</title>
+<rect x=".025" y=".025" width="0.95" height="0.95" rx=".10" fill="#e0e7ee" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="0.74" rx=".09" fill="#edf2f7"/>
+<text x="0.5" y="0.545" text-anchor="middle" font-size="0.2" fill="#7b8997">▽</text>
+</g>
+<g data-keycode="TD(TD_COPY_CUT)" transform="rotate(-30 13 4.25) translate(11 4.25)"><title>TD(TD_COPY_CUT)</title>
+<rect x=".025" y=".025" width="0.95" height="1.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.905" text-anchor="middle" font-size="0.2" fill="#102e48">Copy</text>
+<text x="0.5" y="1.185" text-anchor="middle" font-size="0.1295238095238095" fill="#102e48">2 taps: cut</text>
+</g>
+<g data-keycode="PAST_PS" transform="rotate(-30 13 4.25) translate(12 4.25)"><title>PAST_PS</title>
+<rect x=".025" y=".025" width="0.95" height="1.95" rx=".10" fill="#59b5ff" stroke="#52738e" stroke-width=".012"/>
+<rect x=".11" y=".10" width="0.78" height="1.74" rx=".09" fill="#a0d9ff"/>
+<text x="0.5" y="0.905" text-anchor="middle" font-size="0.2" fill="#102e48">Paste</text>
+<text x="0.5" y="1.185" text-anchor="middle" font-size="0.1111111111111111" fill="#102e48">hold: special</text>
+</g>
+</g>
+<text x="28" y="714" font-size="15">Tap label first · hold functions below · “2 taps” = tap dance · Hyper = Ctrl+Opt+Cmd+Shift</text>
+<text x="28" y="739" font-size="14" fill="#576b7d">▽ transparent: falls through to active lower layers · Disabled: no action · Geometry adapted from Mat's original KLE layout</text>
+</g></svg>

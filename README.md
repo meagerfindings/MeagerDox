@@ -7,11 +7,13 @@
 - [Features](#features)
 	- [Tap/Hold Macro Keys](#taphold-macro-keys)
 	- [TapDance Keys](#tapdance-keys)
+- [Base Layer](#base-layer)
 - [Symbols Layer](#symbols-layer)
 - [Mouse & Media Keys Layer](#mouse-media-keys-layer)
 - [Markdown Layer](#markdown-layer)
 - [Arrow/Movements Layer](#arrowmovements-layer)
 - [Numpad Layer](#numpad-layer)
+- [Regenerating Layout Images](#regenerating-layout-images)
 
 <!-- /TOC -->
 
@@ -33,49 +35,37 @@ Many features in this layout are either directly inspired by or are adaptations 
 
 ### Tap/Hold Macro Keys
 * `Paste/Paste Special` key sends Paste on tap and Paste Special when held.
-* `Screen/Video` key sends `||scrn` when tapped and `||video` when held
-  - [Typinator](http://www.ergonis.com/products/typinator/) expands `||scrn` into `(Screenshot: <CLIPBOARD CONTENTS>)`, and `||video` into `(Video: <CLIPBOARD CONTENTS>)`, the QMK macro then moves back to before the last paren, inserts a space and removes a space to create a hyperlink for use in Zendesk.
-* When tapped, `Todoist` toggles quick add window for a new Todoist task (`CMD + Shift + A`) and switches to Todoist when held
-* The RubyMine key opens RubyMine by triggering spotlight, typing out `Rubymine`, and submitting the enter key.
-* `Zendesk` triggers spotlight and then calls Typinator expansion to open my Zendesk Agent dashboard in Chrome.
+* `Screen UI` (`MD_LINK`) opens the macOS screenshot UI (`Shift + Cmd + 5`) on tap. Holding it for more than 150 ms inserts `[](clipboard URL)` and moves the cursor into the display-text brackets.
+* `Screen clip` (`SCRNSHOT_CLIP`) sends `Ctrl + Shift + Cmd + 4` on the Symbols and Markdown layers for a selection screenshot to the clipboard.
 
 
 ### TapDance Keys
 * `Copy/Cut` key copies on tap, cut's on two taps.
-* One tap on `Snagit` key = sends `Ctrl + Shift + C` which is Snagit's selector and two taps on `Snagit` key = `Cmd + Shift + Opt + 4`, OS X cropping screenshot that is copied to the clipboard only.
 * Tapping the `[{(`/`)}]` keys once yields `[` or `{` when the shift key is engaged, tapping them twice yields `(`.
+
+## Base Layer
+
+![Base layer keyboard layout](images/base-layer.svg)
+
+The base layer uses QWERTY with F1–F12 across the top. Smaller legends show hold actions; `2 taps` marks tap-dance actions. Hyper means Ctrl + Option + Cmd + Shift, and one-shot modifiers apply to the next key when tapped.
+
+Both bottom-row `MEDIA` keys toggle the mouse/media layer. Holding `J` or the left Ctrl thumb key also activates it temporarily. The other layer holds are shown on F, Delete, Backspace, Enter, and Space.
+
+In the other layer images, muted `▽` keys are transparent: they fall through to the next active lower layer. Dark `Disabled` keys do nothing. These images show each layer's own bindings, not a flattened combination of active layers.
 
 ## Symbols Layer
 
-Holding down the `enter` key with your right thumb toggles the symbol layer.
+![Symbols layer keyboard layout](images/symbol-layer.svg)
+
+Holding down the `enter` key with your right thumb activates the symbol layer until released.
 
 I've placed my most used symbols under the homerow. Granted, right now I mainly right emails/support ticket responses, so this home row may need to change as I transition to software engineering.
 
 ## Mouse & Media Keys Layer
 
-```
-    Left Hand                              Right Hand
-    ,--------------------------------------------------.           ,--------------------------------------------------.
-    |        |      |      |CMD→ |      |      |      |           | XKCD |      |      |      |      |      |  F15   |
-    |--------+------+------+------+------+-------------|           |------+------+------+------+------+------+--------|
-    |        |      |Whl Up| MsUp |Whl Dn|      |      |           |      |      |      |      |      |      |  F14   |
-    |--------+------+------+------+------+------|      |           |      |------+------+------+------+------+--------|
-    |        |Ctl L |MsLeft|MsDown|MsRght|Ctl R |------|           |------|      | Mute | Vol- | Vol+ |      | Play   |
-    |--------+------+------+------+------+------|      |           |      |------+------+------+------+------+--------|
-    |        |      |WHL L |CMD← |WHL R |      |      |           |      |      |      | Prev | Next |      |        |
-    `--------+------+------+------+------+-------------'           `-------------+------+------+------+------+--------'
-      |      |      |      |      |      |                                       | Mute |      |      |      |      |
-      `----------------------------------'                                       `----------------------------------'
-                                         ,-------------.       ,-------------.
-                                         |      |      |       |LAYER?|      |
-                                  ,------|------|------|       |------+------+------.
-                                  | Left |Right |      |       |      |Copy/ | Paste|
-                                  | Click|Click |------|       |------| cut  |/Paste|
-                                  |      |      |      |       |      |      |special|
-                                  `--------------------'       `--------------------'
-```
+![Mouse and media layer keyboard layout](images/mouse-layer.svg)
 
-Holding down the `J` key (with left hand modifier access) toggles the mouse and media layer. Your left hand controls the mouse directions using familiar ESDF-like movement.
+Hold `J` or the left Ctrl thumb key, or tap either bottom-row `MEDIA` toggle. Your left hand controls the mouse directions using familiar ESDF-like movement.
 
 The right hand has media controls under the homerow for quick muting/volume control/play.
 
@@ -83,14 +73,35 @@ The right hand has media controls under the homerow for quick muting/volume cont
 
 ## Markdown Layer
 
-This layer places most common markdown symbols under the right hand. You can reach this layer by holding down the `F` key on your left hand.
+![Markdown layer keyboard layout](images/markdown-layer.svg)
+
+This layer places most common markdown symbols under the right hand. You can reach this layer by holding down `F` or the Delete thumb key on your left hand. `**|**` marks the bold macro, with `|` showing the final cursor position rather than a typed character.
 
 ## Arrow/Movements Layer
+
+![Arrows and navigation layer keyboard layout](images/arrows-layer.svg)
 
 Toggled by holding down the space key with the right thumb. This isn't vim like movement, nope, it's `WASD` but over one column. So I guess it's actually `ESDF` on the left hand and `IJKL` on the right hand to better line up with the columns offset/staggered columns on the Dox.
 
 ## Numpad Layer
 
+![Numpad layer keyboard layout](images/numpad-layer.svg)
+
 My right hand is pretty comfortable with tenkey number input so this is easily accessible by holding down backspace with the left thumb.
 
-Also, on the left hand, there is a tap to copy and hold to cut macro under the `D` key, and a tap to paste and a hold to paste special macro on the `F` key. I guess I'm to too lazy to move my fingers when copying/pasting...
+On the left hand, the `D` position copies on one tap and cuts on two taps. The `F` position pastes on tap and sends Paste Special when held. `KP` labels distinguish keypad keycodes from the ordinary number-row and punctuation keys.
+
+## Regenerating Layout Images
+
+The original images were made with [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/#/gists/58a85096e0ad0f343b57ea005121b261), then later linked from an external website. The local renders reuse that layout's stagger, key sizes, rotated thumb clusters, and blue keycap style. Retired layers are omitted.
+
+Run from this repository with [uv](https://docs.astral.sh/uv/) and Python 3.10 or later:
+
+```sh
+uv run scripts/render-keymaps.py
+uv run scripts/render-keymaps.py --check
+```
+
+The script reads all six `LAYOUT_ergodox` definitions directly from `keymap.c` and writes SVG and PNG versions into `images/`. The README uses scalable SVGs; PNGs are available for sharing. No QMK checkout is required. CairoSVG is pinned in the script; its system dependencies include Cairo and fonts (these renders use DejaVu Sans).
+
+Key positions update automatically when the C layout changes. If a custom macro's behavior changes, update its human-readable label in `scripts/render-keymaps.py` too. Unknown keycodes and unexpected layer/key counts stop generation; `--check` detects stale images. PNG byte comparisons require the same Cairo/font environment.
